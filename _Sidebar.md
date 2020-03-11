@@ -1,4 +1,4 @@
 - [API](https://github.com/airaria/TextBrewer/wiki)
-    - [Classes and Functions](https://github.com/airaria/TextBrewer/wiki/Classes-and-Functions)
     - [Core Concepts](https://github.com/airaria/TextBrewer/wiki/Core-Concepts)
+    - [Classes and Functions](https://github.com/airaria/TextBrewer/wiki/Classes-and-Functions)
     - [Presets](https://github.com/airaria/TextBrewer/wiki/Presets)
