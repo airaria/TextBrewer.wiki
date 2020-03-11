@@ -1,3 +1,7 @@
+- [Presets](https://github.com/airaria/TextBrewer/wiki/Presets)
+    - [Customization](#Customization)
+    - [Intermediate Loss](#Intermediate-Loss)
+
 Presets include some pre-defined loss functions and strategies.
 
 * **textbrewer.presets.ADAPTOR_KEYS** (`List`)
