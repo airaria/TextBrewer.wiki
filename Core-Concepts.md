@@ -1,5 +1,3 @@
-## Core Concepts
-
 ### Variables
 
 * **Model_T**: an instance of `torch.nn.Module`, the teacher model, which usually has more parameters than the student model.
