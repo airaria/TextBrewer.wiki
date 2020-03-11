@@ -1,3 +1,8 @@
+- [Core Concepts](https://github.com/airaria/TextBrewer/wiki/Core-Concepts)
+    - [Variables](#Variables)
+    - [Config and Distiller](#Config-and-Distiller)
+    - [User-Defined Functions](#User-Defined-Functions)
+
 ### Variables
 
 * **Model_T**: an instance of `torch.nn.Module`, the teacher model, which usually has more parameters than the student model.
