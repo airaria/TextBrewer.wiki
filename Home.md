@@ -1,5 +1,6 @@
-This is the full API documentation of TextBrewer. Meanwhile, we are working on moving to **readthedoc** in the near future.
+## Full Documentation: [https://textbrewer.readthedocs.io/](https://textbrewer.readthedocs.io/)
 
+**Note: the following docs are no longer updated since TextBrewer 0.1.8. Please redirect to [readthedoc](https://textbrewer.readthedocs.io/).**
 - [API](https://github.com/airaria/TextBrewer/wiki)
     - [Core Concepts](https://github.com/airaria/TextBrewer/wiki/Core-Concepts)
     - [Classes and Functions](https://github.com/airaria/TextBrewer/wiki/Classes-and-Functions)
